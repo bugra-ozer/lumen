@@ -28,7 +28,11 @@ Deployed and usable at: [Lumen](https://lumen-mmjq.onrender.com/)
 
 ## Architecture
 
-![Architecture](asset/lumen_architecture.svg)
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="asset/lumen_architecture_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="asset/lumen_architecture_light.svg">
+    <img alt = "lumen" src="asset/lumen_architecture_light.svg">
+</picture>
 
 ---
 
