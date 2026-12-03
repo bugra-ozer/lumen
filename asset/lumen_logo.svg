@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <svg viewBox="0 0 500 100" xmlns="http://www.w3.org/2000/svg">
+  <rect id="background" x="0" y="0" width="500" height="100" rx="12" fill="#0d1117"/>
   <defs>
     <linearGradient id="bladeGradA" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0" stop-color="#93C5FD"/>
