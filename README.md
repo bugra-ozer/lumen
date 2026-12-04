@@ -3,6 +3,7 @@
     <source media="(prefers-color-scheme: light)" srcset="asset/lumen_logo_light.svg">
     <img alt = "lumen" src="asset/lumen_logo_light.svg">
 </picture>
+
 > A movie recommendation engine with a Flask API, JWT auth, and Bayesian scoring against the IMDb dataset.
 
 [![.github/workflows/ci.yml](https://img.shields.io/github/actions/workflow/status/bugra-ozer/lumen/ci.yml?style=flat-square&logo=github&label=Continuous%20Integration)](https://github.com/bugra-ozer/lumen/actions/workflows/ci.yml)
